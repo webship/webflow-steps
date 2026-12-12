@@ -388,6 +388,10 @@ The features assert the demo site's own copy, item counts and paths (`/about.htm
 
 The package is published to npmjs.com as [`@webship-js/webflow-steps`](https://www.npmjs.com/package/@webship-js/webflow-steps). Development happens in this GitHub repository through pull requests against `2.0.x`.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT
