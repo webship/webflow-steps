@@ -2,6 +2,10 @@
 
 # webflow-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/webflow-steps) · [GitHub](https://github.com/webship/webflow-steps) · [Issues](https://github.com/webship/webflow-steps/issues) · [Releases](https://github.com/webship/webflow-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/webflow-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Step definitions for [webship-js](https://www.npmjs.com/package/webship-js), a Playwright and Cucumber test framework, that understand the markup **Webflow itself publishes**: the Navbar and its mobile menu, the link of the current page, CMS collection lists, forms with their success and error states, Tabs, Sliders, Dropdowns, Lightboxes, the Ecommerce cart and checkout, the Background Video control, and the ids Webflow stamps on every page. They let a team write readable Gherkin scenarios for a Webflow site, a published one or a code export, without hand-writing CSS selectors.
 
 The pack is a plugin for webship-js. It adds step files and a helpers module to an existing webship-js test project; it does not run on its own.
@@ -186,6 +190,12 @@ module.exports = {
 ```
 
 Run `npx cucumber-js --dry-run` once: it reports any undefined or ambiguous step before a browser opens.
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
+
+Roles as Webflow documents them: https://help.webflow.com/hc/en-us/articles/33961382783763
 
 ## Test users
 
